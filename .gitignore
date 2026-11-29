@@ -1,0 +1,12 @@
+/target/
+/config/
+*.vnm
+
+.DS_Store
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/

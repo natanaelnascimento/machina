@@ -1,0 +1,118 @@
+<html>
+
+<head>
+
+<style>
+<!--
+
+ /* Style Definitions */
+	
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:4.0pt;
+	margin-left:0cm;
+	line-height:107%;
+	font-size:10.0pt;
+	font-family:"SansSerif", "sans-serif";}
+.MsoChpDefault
+	{font-family:"SansSerif", "sans-serif";}
+.MsoPapDefault
+	{margin-bottom:4.0pt;
+	line-height:107%;}
+-->
+</style>
+
+</head>
+
+<body lang=PT-BR style='color: #656565'>
+
+<div class=WordSection1 style='background-color: #eeeeee;'>
+<p class=MsoNormal style='color:#707070;margin:0cm;text-align:
+center;border-bottom:solid 5px #707070;border-top:solid 5px #707070;padding:4pt 4pt 4pt 4pt;'><span style='font-size:30.0pt;line-height:
+107%;font-family:"SansSerif","sans-serif"'>Sobre o Von Neuman Visual Simulator</a></span></p>
+</div>
+
+<p class=MsoNormal></p>
+
+<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;text-indent:20px'><span style='font-size:12.0pt;line-height:107%;font-family:"SansSerif","sans-serif"'>Este
+simulador foi desenvolvido como um dos meios de avalia&ccedil;&atilde;o da disciplina
+<b>Arquitetura de Computadores I</b>, ministrada pelo professor <i>Marco Tulio Chella</i>.</span></p>
+
+<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;text-indent:20px'><span style='font-size:12.0pt;line-height:107%;font-family:"SansSerif","sans-serif"'>O
+software simula um processador baseado na arquitetura computacional de <i>Von
+Neuman</i>, respeitando suas caracter&iacute;sticas.</span></p>
+
+
+<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;text-indent:20px'><span style='font-size:12.0pt;line-height:107%;font-family:"SansSerif","sans-serif"'>Este
+software, incluindo todas as suas partes, inclusive o sistema computacional simulado,
+que inclui <i>barramento</i>, <i>unidade de controle</i>, <i>decodificador</i>, <i>mem&oacute;ria principal</i>, <i>contador de
+programa</i>, <i>registrador de uso geral R1</i>, <i>registrador de uso geral R2</i>, <i>registrador
+de uso espec&iacute;fico de estado da ULA</i>, <i>registrador de uso espec&iacute;fico de resultados
+da ULA</i>, <i>unidade de l&oacute;gica e aritm&eacute;tica</i> e <i>unidade de processamento geral</i>, como
+tamb&eacute;m toda a sua <i>interface gr&aacute;fica</i> e <i>design</i>, al&eacute;m do <i>sistema de leitura e
+grava&ccedil;&atilde;o de arquivos</i> e <i>compilador de c&oacute;digo</i>, foi projetado, desenvolvido e
+implementado por <i>Natanael Santos do Nascimento</i>, aluno do curso <b>Ci&ecirc;ncia da
+Computa&ccedil;&atilde;o</b> na <b>Universidade Federal de Sergipe</b>. A implementa&ccedil;&atilde;o do sistema
+computacional foi realizada sob a orienta&ccedil;&atilde;o do professor <i>Marco Tulio Chella</i>, e
+envolve os conceitos ministrados nas aulas da disciplina. Os requisitos b&aacute;sicos
+e espefifica&ccedil;&otilde;es m&iacute;nimas do simulador tamb&eacute;m foram definidos pelo professor
+<i>Marco Tulio Chella</i>.</span></p>
+
+<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;text-indent:20px'><span style='font-size:12.0pt;line-height:107%;font-family:"SansSerif","sans-serif"'>A
+apresenta&ccedil;&atilde;o do software e do seu funcionamento, foi realizada no dia
+23/04/2013, sendo realizada uma revis&atilde;o no dia 25/04/2013.</span></p>
+
+<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+justify;text-indent:20px'><span style='font-size:12.0pt;line-height:107%;font-family:"SansSerif","sans-serif"'>		O
+software destina-se a fins acad&ecirc;micos, e tem por objetivo promover o
+conhecimento sobre o funcionamento interno dos processadores baseados na
+arquitetura computacional de <i>Von Neuman</i>.</span></p>
+
+<p class=MsoNormal></p>
+
+<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
+center'><span style='font-size:12.0pt;line-height:107%;font-family:"SansSerif","sans-serif"'>		A escolha do nome original do software foi uma homenagem a <i>Edla Elias</i>.</span></p>
+
+<p class=MsoNormal></p>
+
+<p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
+text-align:center'><span style='font-size:12.0pt;line-height:107%;font-family:
+"SansSerif","sans-serif"'><i>S&atilde;o Crist&oacute;v&atilde;o, 25/04/2013.<br>Per&iacute;odo letivo de
+2012.2.</i></span></p>
+
+</div>
+
+<p class=MsoNormal></p>
+
+<div style='color:#707070;background-color:#eeeeee;padding:4pt;margin:0pt 0pt 0pt 0pt;border-top:solid 5px #707070'>
+
+<table width=100% border=none cellspacing=0 cellpadding=0
+ style='margin:0pt;padding:0pt;border-collapse:collapse;border:none'>
+<tr style='margin:0pt;padding:0pt'>
+<td>
+<p class=MsoNormal style='margin:0pt;padding:0pt;text-align:
+left'><span style='font-size:10.0pt;line-height:107%;font-family:"SansSerif","sans-serif"'>Departamento
+de Computa&ccedil;&atilde;o - DCOMP<br>Centro
+de Ci&ecirc;ncias Exatas e Tecnologia - CCET<br>Universidade
+Federal de Sergipe - UFS</span></p>
+</td>
+
+<td width=50% valign=top>
+<p class=MsoNormal style='padding:0pt;margin:0pt;text-align:
+right;'><span style='font-size:10.0pt;line-height:107%;font-family:"SansSerif","sans-serif"'>Vers&atilde;o 3.0 - 2EDF045B05<br>&copy; 2013 Natan Nascimento<br>Licen&ccedil;a Apache 2.0</span></p>
+</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</body>
+
+</html>

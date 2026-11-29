@@ -1,0 +1,1986 @@
+<html>
+
+<head>
+
+<style>
+
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Serif","sans-serif";}
+p.MsoNormal1, li.MsoNormal1, div.MsoNormal1
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Serif","serif";}
+p.MsoNormal2, li.MsoNormal2, div.MsoNormal2
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Monospaced","monospace";}
+p.MsoCaption, li.MsoCaption, div.MsoCaption
+	{margin-top:6.0pt;
+	margin-right:0cm;
+	margin-bottom:6.0pt;
+	margin-left:0cm;
+	font-size:11.0pt;
+	font-family:"SansSerif","sans-serif";
+	font-style:italic;}
+p.MsoList, li.MsoList, div.MsoList
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:6.0pt;
+	margin-left:0cm;
+	font-size:11.0pt;
+	font-family:"SansSerif","sans-serif";}
+p.MsoBodyText, li.MsoBodyText, div.MsoBodyText
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:6.0pt;
+	margin-left:0cm;
+	font-size:11.0pt;
+	font-family:"SansSerif","sans-serif";}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"SansSerif","sans-serif";}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"SansSerif","sans-serif";}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"SansSerif","sans-serif";}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"SansSerif","sans-serif";}
+span.Marcas
+	{mso-style-name:Marcas;
+	font-family:OpenSymbol;}
+p.Ttulo1, li.Ttulo1, div.Ttulo1
+	{mso-style-name:T&iacute;tulo1;
+	margin-top:11.0pt;
+	margin-right:0cm;
+	margin-bottom:6.0pt;
+	margin-left:0cm;
+	page-break-after:avoid;
+	font-size:14.0pt;
+	font-family:"SansSerif","sans-serif";}
+p.ndice, li.ndice, div.ndice
+	{mso-style-name:&iacute;ndice;
+	margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"SansSerif","sans-serif";}
+.MsoChpDefault
+	{font-size:10.0pt;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0cm;
+	margin-left: 12pt;}
+ul
+	{margin-bottom:0cm
+	margin-left: 12pt;}
+-->
+</style>
+
+</head>
+
+<body lang=PT-BR style='line-break:strict;color:#656565'>
+
+<div class=WordSection1>
+
+<div class=WordSection1 style='background-color:#eeeeee;'>
+<p class=MsoNormal style='color:#707070;margin:0cm;text-align:
+center;border-bottom:solid 5px #707070;border-top:solid 5px #707070;padding:4pt 4pt 4pt 4pt;'><span style='font-size:30.0pt;line-height:
+107%;font-family:"SansSerif","sans-serif"'>Especifica&ccedil;&otilde;es</a></span></p>
+</div>
+
+<p class=MsoNormal></p>
+
+<p class=MsoNormal style='margin:0cm;text-align:
+justify;text-indent:20px'><span style='font-size:12.0pt;line-height:107%;font-family:"SansSerif","sans-serif"'>Este guia tem como objetivo mostrar descri&ccedil;&otilde;es do funcionamento do Von Neuman Visual Simulator. &Eacute; poss&iacute;vel obter&aacute; ajuda a respeito das instru&ccedil;&otilde;es, suas funcionalidades e como us&aacute;-las.</span></p>
+
+<p class=MsoNormal style='margin:0cm;text-align:justify;text-indent:20px'><span style='font-size:12.0pt;font-family:"SansSerif","sans-serif"'>Os arquivos <code>.vn</code> cont&ecirc;m o c&oacute;digo-fonte em assembly. Ao compilar, o simulador gera uma imagem de mem&oacute;ria <code>.vnm</code> com o mesmo nome-base, contendo o c&oacute;digo de m&aacute;quina e os dados iniciais. Cada linha tem 16 bits, com at&eacute; 64 linhas no total. Abra um arquivo <code>.vnm</code> na janela principal para carreg&aacute;-lo diretamente na mem&oacute;ria.</span></p>
+
+<p class=MsoNormal></p>
+
+
+<p class=MsoNormal style='color:#707070;margin:0cm;text-align:
+center;border-bottom:solid 2px #707070;border-top:solid 2px #707070;padding:4pt 4pt 4pt 4pt;'><span style='font-size:18.0pt;line-height:
+107%;font-family:"SansSerif","sans-serif"'>CONJUNTO DE INSTRU&Ccedil;&Otilde;ES</span></p>
+</div>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm;margin-left:12pt' type=disc><b></b>
+	<p class=MsoNormal style='margin:0cm'><b>L&Oacute;GICO ARITM&Eacute;TICAS</b></p>
+	<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+		<li class=MsoNormal2>ADD</li>
+		<li class=MsoNormal2>SUB</li>
+		<li class=MsoNormal2>MUL</li>
+		<li class=MsoNormal2>DIV</li>
+		<li class=MsoNormal2>AND</li>
+		<li class=MsoNormal2>OR</li>
+		<li class=MsoNormal2>NOT</li>
+	</ul>
+</ul>
+ 
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm;margin-left:12pt' type=disc><b></b>
+	<p class=MsoNormal style='margin:0cm'><b>MOVIMENTO DE DADOS</b></p>
+	<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+		<li class=MsoNormal2>MOV</li>
+		<li class=MsoNormal2>MOVM</li>
+		<li class=MsoNormal2>MOVRM</li>
+		<li class=MsoNormal2>MOVMR</li>
+	</ul>
+</ul>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm;margin-left:12pt' type=disc><b></b>
+	<p class=MsoNormal style='margin:0cm'><b>SALTOS</b></p>
+	<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+		<li class=MsoNormal2>JUMP</li>
+		<li class=MsoNormal2>JUMPZ</li>
+	</ul>
+</ul>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm;margin-left:12pt' type=disc><b></b>
+	<p class=MsoNormal style='margin:0cm'><b>OUTRAS</b></p>
+	<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+		<li class=MsoNormal2>NOP</li>
+		<li class=MsoNormal2>STOP</li>
+	</ul>
+</ul>
+
+<p class=MsoNormal></p>
+
+<p class=MsoNormal style='color:#707070;margin:0cm;text-align:
+center;border-bottom:solid 2px #707070;border-top:solid 2px #707070;padding:4pt 4pt 4pt 4pt;'><span style='font-size:18pt;line-height:
+107%;font-family:"SansSerif","sans-serif"'>ESQUEMA DE FUNCIONAMENTO DETALHADO DAS INSTRU&Ccedil;&Otilde;ES</span></p>
+
+<p class=MsoNormal></p>
+
+<p class=MsoNormal style='margin:0pt 0pt 0pt 12pt;border-bottom:solid 1px #707070'><b>L&Oacute;GICO ARITM&Eacute;TICAS</b></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>ADD (Soma)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[ADD A1 A2]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A1</span></b><i>: Primeiro argumento</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A2</span></b><i>: Segundo argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>ADD</span></b> - Instru&ccedil;&atilde;o 0001<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A1</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)<br><b><span style='font-family:
+"monospace"'>A2</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o realiza a soma entre
+os valores armazenados nos endere&ccedil;os de mem&oacute;ria passados como argumento. O
+resultado &eacute; sempre armazenado no registrador R1.</p>
+
+<p class=MsoNormal1 style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
+style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'>
+ como argumentos. A instru&ccedil;&atilde;o </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>MOVERM</span></b><i><span style='font-size:11.0pt'> &eacute;
+adicionada automaticamente e o valor do registrador passado &eacute; transferido para
+o primeiro endere&ccedil;o de mem&oacute;ria dispon&iacute;vel. &eacute; poss&iacute;vel tamb&eacute;m passar valores
+num&eacute;ricos, que tamb&eacute;m ser&atilde;o transferidos para o primeiro endere&ccedil;o de mem&oacute;ria
+dispon&iacute;vel.</span></i></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>SUB (Subtra&ccedil;&atilde;o)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[SUB A1 A2]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A1</span></b><i>: Primeiro argumento</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A2</span></b><i>: Segundo argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>SUB</span></b> - Instru&ccedil;&atilde;o 0010<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A1</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)<br><b><span style='font-family:
+"monospace"'>A2</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o realiza a subtra&ccedil;&atilde;o
+do valor armazenado no primeiro endere&ccedil;o de mem&oacute;ria pelo valor do segundo,
+ambos passados como argumento. O resultado &eacute; sempre armazenado no registrador
+R1.</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
+style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'>
+ como argumentos. A instru&ccedil;&atilde;o </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>MOVERM</span></b><i><span style='font-size:11.0pt'> &eacute;
+adicionada automaticamente e o valor do registrador passado &eacute; transferido para
+o primeiro endere&ccedil;o de mem&oacute;ria dispon&iacute;vel. &eacute; poss&iacute;vel tamb&eacute;m passar valores
+num&eacute;ricos, que tamb&eacute;m ser&atilde;o transferidos para o primeiro endere&ccedil;o de mem&oacute;ria
+dispon&iacute;vel.</span></i></p>
+
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>MUL (Multiplica&ccedil;&atilde;o)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[MUL A1 A2]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A1</span></b><i>: Primeiro argumento</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A2</span></b><i>: Segundo argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>MUL</span></b> - Instru&ccedil;&atilde;o 0011<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A1</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)<br><b><span style='font-family:
+"monospace"'>A2</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o realiza a multiplica&ccedil;&atilde;o
+entre os valores armazenados nos endere&ccedil;os de mem&oacute;ria passados como argumento.
+O resultado &eacute; sempre armazenado no registrador R1.</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
+style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'>
+ como argumentos. A instru&ccedil;&atilde;o </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>MOVERM</span></b><i><span style='font-size:11.0pt'> &eacute;
+adicionada automaticamente e o valor do registrador passado &eacute; transferido para
+o primeiro endere&ccedil;o de mem&oacute;ria dispon&iacute;vel. &eacute; poss&iacute;vel tamb&eacute;m passar valores
+num&eacute;ricos, que tamb&eacute;m ser&atilde;o transferidos para o primeiro endere&ccedil;o de mem&oacute;ria
+dispon&iacute;vel.</span></i></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>DIV (Divis&atilde;o)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[DIV A1 A2]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A1</span></b><i>: Primeiro argumento</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A2</span></b><i>: Segundo argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>DIV</span></b> - Instru&ccedil;&atilde;o 0100<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A1</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)<br><b><span style='font-family:
+"monospace"'>A2</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o realiza a divis&atilde;o do
+valor armazenado no primeiro endere&ccedil;o de mem&oacute;ria pelo valor do segundo, ambos
+passados como argumento. A parte inteira do resultado &eacute; sempre armazenado no registrador
+R1, e a parte flutuante &eacute; armazenada no registrador R2.</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
+style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'>
+ como argumentos. A instru&ccedil;&atilde;o </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>MOVERM</span></b><i><span style='font-size:11.0pt'> &eacute;
+adicionada automaticamente e o valor do registrador passado &eacute; transferido para
+o primeiro endere&ccedil;o de mem&oacute;ria dispon&iacute;vel. &eacute; poss&iacute;vel tamb&eacute;m passar valores
+num&eacute;ricos, que tamb&eacute;m ser&atilde;o transferidos para o primeiro endere&ccedil;o de mem&oacute;ria
+dispon&iacute;vel.</span></i></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>AND (E L&oacute;gico)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[AND A1 A2]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A1</span></b><i>: Primeiro argumento</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A2</span></b><i>: Segundo argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>AND</span></b> - Instru&ccedil;&atilde;o 0101<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A1</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)<br><b><span style='font-family:
+"monospace"'>A2</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o realiza a opera&ccedil;&atilde;o
+and (e l&oacute;gico) entre os valores armazenados nos endere&ccedil;os de mem&oacute;ria passados
+como argumento. O resultado &eacute; sempre armazenado no registrador R1.</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
+style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> como
+argumentos. A instru&ccedil;&atilde;o </span></i><b><span style='font-size:11.0pt;font-family:
+"monospace"'>MOVERM</span></b><span style='font-size:11.0pt'> <i>&eacute; adicionada
+automaticamente e o valor do registrador passado &eacute; transferido para o primeiro
+endere&ccedil;o de mem&oacute;ria dispon&iacute;vel. &eacute; poss&iacute;vel tamb&eacute;m passar valores l&oacute;gicos (</i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>TRUE </span></b><i><span
+style='font-size:11.0pt'>ou </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>FALSE</span></b><i><span style='font-size:11.0pt'>),
+que tamb&eacute;m ser&atilde;o transferidos para o primeiro endere&ccedil;o de mem&oacute;ria dispon&iacute;vel.</span></i></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>OR (Ou L&oacute;gico)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[OR A1 A2]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A1</span></b><i>: Primeiro argumento</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A2</span></b><i>: Segundo argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>OR</span></b> - Instru&ccedil;&atilde;o 0110<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A1</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)<br><b><span style='font-family:
+"monospace"'>A2</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o realiza a opera&ccedil;&atilde;o or
+(ou l&oacute;gico) entre os valores armazenados nos endere&ccedil;os de mem&oacute;ria passados como
+argumento. O resultado &eacute; sempre armazenado no registrador R1.</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
+style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> como
+argumentos. A instru&ccedil;&atilde;o </span></i><b><span style='font-size:11.0pt;font-family:
+"monospace"'>MOVERM</span></b><span style='font-size:11.0pt'> <i>&eacute; adicionada
+automaticamente e o valor do registrador passado &eacute; transferido para o primeiro
+endere&ccedil;o de mem&oacute;ria dispon&iacute;vel. &eacute; poss&iacute;vel tamb&eacute;m passar valores l&oacute;gicos (</i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>TRUE </span></b><i><span
+style='font-size:11.0pt'>ou </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>FALSE</span></b><i><span style='font-size:11.0pt'>),
+que tamb&eacute;m ser&atilde;o transferidos para o primeiro endere&ccedil;o de mem&oacute;ria dispon&iacute;vel.</span></i></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>NOT (Nega&ccedil;&atilde;o L&oacute;gica)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[NOT A]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A</span></b><i>: Argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>NOT</span></b> - Instru&ccedil;&atilde;o 0111<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o realiza a opera&ccedil;&atilde;o not
+(nega&ccedil;&atilde;o l&oacute;gica) no valor armazenado no endere&ccedil;o de mem&oacute;ria passado como
+argumento. O resultado &eacute; sempre armazenado no registrador R1.</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
+style='font-size:11.0pt'> ou </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> como
+argumento. A instru&ccedil;&atilde;o </span></i><b><span style='font-size:11.0pt;font-family:
+"monospace"'>MOVERM</span></b><span style='font-size:11.0pt'> <i>&eacute; adicionada
+automaticamente e o valor do registrador passado &eacute; transferido para o primeiro
+endere&ccedil;o de mem&oacute;ria dispon&iacute;vel. &eacute; poss&iacute;vel tamb&eacute;m passar valores l&oacute;gicos (</i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>TRUE </span></b><i><span
+style='font-size:11.0pt'>ou </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>FALSE</span></b><i><span style='font-size:11.0pt'>),
+que tamb&eacute;m ser&atilde;o transferidos para o primeiro endere&ccedil;o de mem&oacute;ria dispon&iacute;vel.</span></i></p>
+
+<p class=MsoNormal></p>
+
+<p class=MsoNormal style='margin:0pt 0pt 0pt 12pt;border-bottom:solid 1px #707070'><b>MOVIMENTO DE DADOS</b></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>MOV (Mover - Registradores)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[MOV A1 A2]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A1</span></b><i>: Primeiro argumento</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A2</span></b><i>: Segundo argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>MOV</span></b> - Instru&ccedil;&atilde;o 1000<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A1</span></b> - Argumento* - um registrador (6 bits)<br><b><span style='font-family:
+"monospace"'>A2</span></b> - Argumento* - um registrador (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o copia o dado do
+registrador passado no primeiro argumento para o registrador passado no segundo
+argumento. </p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
+style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> como
+argumentos. Apenas os valores </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>R1</span></b><i><span style='font-size:11.0pt'> e </span></i><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R2</span></b><i><span
+style='font-size:11.0pt'>, que representam os nomes dos registradores podem ser
+passados como argumento para esta instru&ccedil;&atilde;o.</span></i></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>MOVM (Mover - Mem&oacute;ria Principal)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[MOVM A1 A2]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A1</span></b><i>: Primeiro argumento</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A2</span></b><i>: Segundo argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>MOVM</span></b> - Instru&ccedil;&atilde;o 1001<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A1</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)<br><b><span style='font-family:
+"monospace"'>A2</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o copia o dado do endere&ccedil;o
+de mem&oacute;ria passado no primeiro argumento para o endere&ccedil;o passado no segundo
+argumento.</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, n&atilde;o &eacute; poss&iacute;vel passar </i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
+style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> como
+argumentos para esta instru&ccedil;&atilde;o. Apenas valores literais, que representam os endere&ccedil;os
+de mem&oacute;ria, podem ser passados como argumento para esta instru&ccedil;&atilde;o.</span></i></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>MOVRM (Mover - Registrador para Mem&oacute;ria Principal)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[MOVRM A1 A2]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A1</span></b><i>: Primeiro argumento</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A2</span></b><i>: Segundo argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>MOVRM</span></b> - Instru&ccedil;&atilde;o 1010<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A1</span></b> - Argumento* - um registrador (6 bits)<br><b><span style='font-family:
+"monospace"'>A2</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o copia o dado do
+registrador passado no primeiro argumento para o endere&ccedil;o de mem&oacute;ria passado no
+segundo argumento.</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
+style='font-size:11.0pt'> ou </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> no
+primeiro argumento. Apenas valores literais, que representam os endere&ccedil;os de
+mem&oacute;ria, podem ser passados como segundo argumento para esta instru&ccedil;&atilde;o.</span></i></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>MOVMR (Mover - Mem&oacute;ria Principal para Registrador)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[MOVMR A1 A2]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A1</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#F7CAAC;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A2</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A1</span></b><i>: Primeiro argumento</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A2</span></b><i>: Segundo argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>MOVMR</span></b> - Instru&ccedil;&atilde;o 1011<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A1</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)<br><b><span style='font-family:
+"monospace"'>A2</span></b> - Argumento* - um registrador (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o copia o dado do
+endere&ccedil;o de mem&oacute;ria passado no primeiro argumento para o registrador passado no
+segundo argumento. </p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
+style='font-size:11.0pt'> ou </span></i><b><span style='font-size:11.0pt;
+font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> no
+segundo argumento. Apenas valores literais, que representam os endere&ccedil;os de
+mem&oacute;ria, podem ser passados como primeiro argumento para esta instru&ccedil;&atilde;o.</span></i></p>
+
+<p class=MsoNormal></p>
+
+<p class=MsoNormal style='margin:0pt 0pt 0pt 12pt;border-bottom:solid 1px #707070'><b>SALTOS</b></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>JUMP (Salto)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[JUMP A]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A</span></b><i>: Argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>JUMP</span></b> - Instru&ccedil;&atilde;o 1100<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o realiza um salto
+para a posi&ccedil;&atilde;o de mem&oacute;ria especificada no argumento passado.</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar apenas um valor
+literal que, representa o n&uacute;mero da linha do c&oacute;digo que cont&eacute;m a instru&ccedil;&atilde;o para
+onde ser&aacute; realizado o salto. O compilador automaticamente encontra a posi&ccedil;&atilde;o de
+mem&oacute;ria correta e atribui &agrave; instru&ccedil;&atilde;o.</i></span></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>JUMPZ (Salto Condicional)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[JUMPZ A]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#9CC2E5;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>A</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>A</span></b><i>: Argumento</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>JUMPZ</span></b> - Instru&ccedil;&atilde;o 1101<sub>2</sub> (4 bits)<br><b><span style='font-family:
+"monospace"'>A</span></b> - Argumento* - um endere&ccedil;o de mem&oacute;ria (6 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o realiza um salto
+para a posi&ccedil;&atilde;o de mem&oacute;ria especificada no argumento passado.<br>
+Esta instru&ccedil;&atilde;o s&oacute; &eacute; realizada se o valor do registrador de estado corresponder ao estado ZERO (quando uma
+opera&ccedil;&atilde;o da ULA gera o resultado 0).</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar apenas um valor
+literal que, representa o n&uacute;mero da linha do c&oacute;digo que cont&eacute;m a instru&ccedil;&atilde;o para
+onde ser&aacute; realizado o salto. O compilador automaticamente encontra a posi&ccedil;&atilde;o de
+mem&oacute;ria correta e atribui &agrave; instru&ccedil;&atilde;o.</i></span></p>
+
+<p class=MsoNormal></p>
+
+<p class=MsoNormal style='margin:0pt 0pt 0pt 12pt;border-bottom:solid 1px #707070'><b>OUTRAS</b></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>NOP (Instru&ccedil;&atilde;o Vazia)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[NOP]</span></b></p>
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>NOP</span></b> - Instru&ccedil;&atilde;o 0000<sub>2</sub> (4 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'><i>A instru&ccedil;&atilde;o n&atilde;o executa nada.
+Simplesmente consome alguns ciclos de clock.</i></p>
+
+<p class=MsoNormal></p>
+
+<ul class=MsoNormal ul style='margin-top:0cm' type=disc><b></b>
+	<li class=MsoNormal><b><i>STOP (Encerrar o Processamento)</i></b></li>
+</ul>
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>[STOP]</span></b></p>
+
+
+<table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
+ style='margin-left:35.45pt;border-collapse:collapse;border:none'>
+ <tr>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.05pt;border:solid windowtext 1.0pt;
+  border-left:none;background:#A6A6A6;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>I</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+  <td width=40 valign=top style='width:30.1pt;border:solid windowtext 1.0pt;
+  border-left:none;padding:0cm 5.4pt 0cm 5.4pt'>
+  <p class=MsoNormal align=center style='text-align:center'><b><span
+  style='font-family:"Monospaced","monospace"'>&nbsp;</span></b></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal style='margin-left:35.45pt'><i>Onde:</i><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span
+style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&atilde;o</i></p>
+
+
+<p class=MsoNormal style='margin-left:35.45pt'><b><span style='font-family:
+"monospace"'>STOP</span></b> - Instru&ccedil;&atilde;o* 1110<sub>2</sub> (4 bits)</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify'>A instru&ccedil;&atilde;o encerra o
+processamento.</p>
+
+<p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
+o editor de c&oacute;digo do Von Neuman Visual Simulator, esta instru&ccedil;&atilde;o &eacute; adicionada
+automaticamente ao fim do c&oacute;digo.</i></span></p>
+
+</div>
+
+</body>
+
+</html>
