@@ -156,7 +156,7 @@ public class Janela extends javax.swing.JFrame {
         back = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setTitle("Von Neuman Visual Simulator");
+        setTitle("Machina");
         setBackground(new java.awt.Color(249, 249, 249));
         setIconImage(java.awt.Toolkit.getDefaultToolkit().getImage(getClass().getResource("/resources/icon.png")));
         setName("fundo"); // NOI18N

@@ -49,12 +49,12 @@ public class Launcher {
             compilador = new Compilador();
             gui.setIC(compilador);
             if(fileManager.verErros()) {
-                Mensagem.mostrarMensagem(gui.getJanela(), "O sistema do Von Neuman Visual Simulator encontrou um erro na última inicialização e foi encerrado.\nEncontramos algumas falhas nos arquivos de configuração, mas já tentamos resolvê-las.\nVerifique se o erro foi corrigido.", "Erro de inicialização!", Mensagem.INFORMATION, false);
+                Mensagem.mostrarMensagem(gui.getJanela(), "O Machina encontrou um erro na última inicialização e foi encerrado.\nEncontramos algumas falhas nos arquivos de configuração, mas já tentamos resolvê-las.\nVerifique se o erro foi corrigido.", "Erro de inicialização!", Mensagem.INFORMATION, false);
                 fileManager.resetError();
             }
             gui.start();
         } catch (Exception e) {
-            Mensagem.mostrarMensagem(null, "Encontramos um erro ao tentar inicializar o aplicativo do Von Neuman Visual Simulator.\nO sistema será encerrado e nós tentaremos corrigir todas as falhas.\nAs preferências de velocidade de processamento e localização do último arquivo de código utilizado podem ser perdidas.\nReinicie o aplicativo e verifique se o erro foi corrigido.", "Erro interno!", Mensagem.ERRO, false);
+            Mensagem.mostrarMensagem(null, "Encontramos um erro ao tentar inicializar o Machina.\nO sistema será encerrado e nós tentaremos corrigir todas as falhas.\nAs preferências de velocidade de processamento e localização do último arquivo de código utilizado podem ser perdidas.\nReinicie o aplicativo e verifique se o erro foi corrigido.", "Erro interno!", Mensagem.ERRO, false);
             fileManager.resetConfig();
             System.exit(0);
         }

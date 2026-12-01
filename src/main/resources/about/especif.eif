@@ -119,7 +119,7 @@ center;border-bottom:solid 5px #707070;border-top:solid 5px #707070;padding:4pt 
 <p class=MsoNormal></p>
 
 <p class=MsoNormal style='margin:0cm;text-align:
-justify;text-indent:20px'><span style='font-size:12.0pt;line-height:107%;font-family:"SansSerif","sans-serif"'>Este guia tem como objetivo mostrar descri&ccedil;&otilde;es do funcionamento do Von Neuman Visual Simulator. &Eacute; poss&iacute;vel obter&aacute; ajuda a respeito das instru&ccedil;&otilde;es, suas funcionalidades e como us&aacute;-las.</span></p>
+justify;text-indent:20px'><span style='font-size:12.0pt;line-height:107%;font-family:"SansSerif","sans-serif"'>Este guia tem como objetivo mostrar descri&ccedil;&otilde;es do funcionamento do Machina. &Eacute; poss&iacute;vel obter&aacute; ajuda a respeito das instru&ccedil;&otilde;es, suas funcionalidades e como us&aacute;-las.</span></p>
 
 <p class=MsoNormal style='margin:0cm;text-align:justify;text-indent:20px'><span style='font-size:12.0pt;font-family:"SansSerif","sans-serif"'>Os arquivos <code>.vn</code> cont&ecirc;m o c&oacute;digo-fonte em assembly. Ao compilar, o simulador gera uma imagem de mem&oacute;ria <code>.vnm</code> com o mesmo nome-base, contendo o c&oacute;digo de m&aacute;quina e os dados iniciais. Cada linha tem 16 bits, com at&eacute; 64 linhas no total. Abra um arquivo <code>.vnm</code> na janela principal para carreg&aacute;-lo diretamente na mem&oacute;ria.</span></p>
 
@@ -299,7 +299,7 @@ os valores armazenados nos endere&ccedil;os de mem&oacute;ria passados como argu
 resultado &eacute; sempre armazenado no registrador R1.</p>
 
 <p class=MsoNormal1 style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+o editor de c&oacute;digo do Machina, &eacute; poss&iacute;vel passar </i></span><b><span
 style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
 style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
 font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'>
@@ -422,7 +422,7 @@ ambos passados como argumento. O resultado &eacute; sempre armazenado no registr
 R1.</p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+o editor de c&oacute;digo do Machina, &eacute; poss&iacute;vel passar </i></span><b><span
 style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
 style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
 font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'>
@@ -545,7 +545,7 @@ entre os valores armazenados nos endere&ccedil;os de mem&oacute;ria passados com
 O resultado &eacute; sempre armazenado no registrador R1.</p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+o editor de c&oacute;digo do Machina, &eacute; poss&iacute;vel passar </i></span><b><span
 style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
 style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
 font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'>
@@ -668,7 +668,7 @@ passados como argumento. A parte inteira do resultado &eacute; sempre armazenado
 R1, e a parte flutuante &eacute; armazenada no registrador R2.</p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+o editor de c&oacute;digo do Machina, &eacute; poss&iacute;vel passar </i></span><b><span
 style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
 style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
 font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'>
@@ -790,7 +790,7 @@ and (e l&oacute;gico) entre os valores armazenados nos endere&ccedil;os de mem&o
 como argumento. O resultado &eacute; sempre armazenado no registrador R1.</p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+o editor de c&oacute;digo do Machina, &eacute; poss&iacute;vel passar </i></span><b><span
 style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
 style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
 font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> como
@@ -914,7 +914,7 @@ style='font-family:"Monospaced","monospace"'>A2</span></b><i>: Segundo argumento
 argumento. O resultado &eacute; sempre armazenado no registrador R1.</p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+o editor de c&oacute;digo do Machina, &eacute; poss&iacute;vel passar </i></span><b><span
 style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
 style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
 font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> como
@@ -1036,7 +1036,7 @@ style='font-family:"Monospaced","monospace"'>A</span></b><i>: Argumento</i></p>
 argumento. O resultado &eacute; sempre armazenado no registrador R1.</p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+o editor de c&oacute;digo do Machina, &eacute; poss&iacute;vel passar </i></span><b><span
 style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
 style='font-size:11.0pt'> ou </span></i><b><span style='font-size:11.0pt;
 font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> como
@@ -1164,7 +1164,7 @@ registrador passado no primeiro argumento para o registrador passado no segundo
 argumento. </p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+o editor de c&oacute;digo do Machina, &eacute; poss&iacute;vel passar </i></span><b><span
 style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
 style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
 font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> como
@@ -1285,7 +1285,7 @@ de mem&oacute;ria passado no primeiro argumento para o endere&ccedil;o passado n
 argumento.</p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, n&atilde;o &eacute; poss&iacute;vel passar </i></span><b><span
+o editor de c&oacute;digo do Machina, n&atilde;o &eacute; poss&iacute;vel passar </i></span><b><span
 style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
 style='font-size:11.0pt'> e </span></i><b><span style='font-size:11.0pt;
 font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> como
@@ -1403,7 +1403,7 @@ registrador passado no primeiro argumento para o endere&ccedil;o de mem&oacute;r
 segundo argumento.</p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+o editor de c&oacute;digo do Machina, &eacute; poss&iacute;vel passar </i></span><b><span
 style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
 style='font-size:11.0pt'> ou </span></i><b><span style='font-size:11.0pt;
 font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> no
@@ -1521,7 +1521,7 @@ endere&ccedil;o de mem&oacute;ria passado no primeiro argumento para o registrad
 segundo argumento. </p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar </i></span><b><span
+o editor de c&oacute;digo do Machina, &eacute; poss&iacute;vel passar </i></span><b><span
 style='font-size:11.0pt;font-family:"Monospaced","monospace"'>R1</span></b><i><span
 style='font-size:11.0pt'> ou </span></i><b><span style='font-size:11.0pt;
 font-family:"Monospaced","monospace"'>R2</span></b><i><span style='font-size:11.0pt'> no
@@ -1640,7 +1640,7 @@ style='font-family:"Monospaced","monospace"'>A</span></b><i>: Argumento</i></p>
 para a posi&ccedil;&atilde;o de mem&oacute;ria especificada no argumento passado.</p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar apenas um valor
+o editor de c&oacute;digo do Machina, &eacute; poss&iacute;vel passar apenas um valor
 literal que, representa o n&uacute;mero da linha do c&oacute;digo que cont&eacute;m a instru&ccedil;&atilde;o para
 onde ser&aacute; realizado o salto. O compilador automaticamente encontra a posi&ccedil;&atilde;o de
 mem&oacute;ria correta e atribui &agrave; instru&ccedil;&atilde;o.</i></span></p>
@@ -1755,7 +1755,7 @@ Esta instru&ccedil;&atilde;o s&oacute; &eacute; realizada se o valor do registra
 opera&ccedil;&atilde;o da ULA gera o resultado 0).</p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, &eacute; poss&iacute;vel passar apenas um valor
+o editor de c&oacute;digo do Machina, &eacute; poss&iacute;vel passar apenas um valor
 literal que, representa o n&uacute;mero da linha do c&oacute;digo que cont&eacute;m a instru&ccedil;&atilde;o para
 onde ser&aacute; realizado o salto. O compilador automaticamente encontra a posi&ccedil;&atilde;o de
 mem&oacute;ria correta e atribui &agrave; instru&ccedil;&atilde;o.</i></span></p>
@@ -1976,7 +1976,7 @@ style='font-family:"Monospaced","monospace"'>I</span></b><i>: Instru&ccedil;&ati
 processamento.</p>
 
 <p class=MsoNormal style='margin-left:35.45pt;text-align:justify;font-family:"Serif","serif"'><span style='font-size:11.0pt'>*<i>Utilizando
-o editor de c&oacute;digo do Von Neuman Visual Simulator, esta instru&ccedil;&atilde;o &eacute; adicionada
+o editor de c&oacute;digo do Machina, esta instru&ccedil;&atilde;o &eacute; adicionada
 automaticamente ao fim do c&oacute;digo.</i></span></p>
 
 </div>

@@ -7,7 +7,7 @@
  *
  * @author Natan Nascimento
  */
-public class Simulador {
+public class Machina {
 
     public static void main(String args[]) {
         Launcher launcher = new Launcher();

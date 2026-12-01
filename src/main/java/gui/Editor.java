@@ -66,7 +66,7 @@ public class Editor extends javax.swing.JFrame {
         back = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DO_NOTHING_ON_CLOSE);
-        setTitle("Von Neuman Visual Simulator - Editor de Código");
+        setTitle("Machina - Editor de Código");
         setIconImage(java.awt.Toolkit.getDefaultToolkit().getImage(getClass().getResource("/resources/icon.png")));
         setMinimumSize(new java.awt.Dimension(600, 370));
         setResizable(false);

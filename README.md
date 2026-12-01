@@ -1,6 +1,6 @@
-# Von Neuman Visual Simulator
+# Machina
 
-Simulador educacional da arquitetura de von Neumann em Java Swing. Ele lê programas em assembly e mostra o caminho das instruções pelos componentes da CPU, incluindo a memória, os registradores e a unidade lógica e aritmética (ULA).
+Machina é um simulador educacional da arquitetura de von Neumann em Java Swing. Ele lê programas em assembly e mostra o caminho das instruções pelos componentes da CPU, incluindo a memória, os registradores e a unidade lógica e aritmética (ULA).
 
 O projeto foi desenvolvido por Natanael Santos do Nascimento para a disciplina de Arquitetura de Computadores I da Universidade Federal de Sergipe (UFS), sob orientação do professor Marco Tulio Chella.
 
@@ -12,10 +12,10 @@ Use um JDK 17 ou superior e o Maven 3.9. Execute os comandos na pasta do projeto
 
 ```sh
 mvn clean package
-java -jar target/von-newman-visual-simulator.jar
+java -jar target/machina.jar
 ```
 
-Em uma IDE Java com suporte a Maven, importe a pasta pelo `pom.xml` e execute a classe `Simulador`. O Maven baixa a biblioteca `AbsoluteLayout` usada pela interface Swing.
+Em uma IDE Java com suporte a Maven, importe a pasta pelo `pom.xml` e execute a classe `Machina`. O Maven baixa a biblioteca `AbsoluteLayout` usada pela interface Swing.
 
 ## Testar com um exemplo
 
